@@ -1,0 +1,12 @@
+# Texas debt collector bond continuity distribution
+# Source: Texas Secretary of State debt collector bond records (the TPDC portal and the classic register), read by Debt Collection Index
+# Read: 2026-11-05
+# By Debt Collection Index, https://debtcollectionindex.com/data/bond-continuity/
+# License: Creative Commons Attribution 4.0 International (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/
+# Credit: Debt Collection Index, https://debtcollectionindex.com/data/bond-continuity/
+"Continuous coverage","Companies","Share"
+"25 or more years","321","15.0%"
+"15 to 24 years","606","28.2%"
+"5 to 14 years","737","34.3%"
+"1 to 4 years","364","17.0%"
+"under 1 year","119","5.5%"

@@ -1,0 +1,13 @@
+# NYC debt collection agency license continuity distribution
+# Source: New York City Department of Consumer and Worker Protection license records, read by Debt Collection Index
+# Read: 2026-11-05
+# By Debt Collection Index, https://debtcollectionindex.com/data/nyc-license-continuity/
+# License: Creative Commons Attribution 4.0 International (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/
+# Credit: Debt Collection Index, https://debtcollectionindex.com/data/nyc-license-continuity/
+# Source dated: 2026-08-20
+"Continuous license tenure","Companies","Share"
+"25 or more years","47","4.7%"
+"15 to 24 years","211","21.3%"
+"5 to 14 years","430","43.4%"
+"1 to 4 years","204","20.6%"
+"under 1 year","98","9.9%"
