@@ -7,6 +7,9 @@ Both tables are free to reuse under the [Creative Commons Attribution 4.0 Intern
 (CC BY 4.0): copy them, share them and build on them, as long as you credit Debt Collection Index with a link to the
 table's page, link to the license, and say if you changed anything.
 
+Archived with a permanent DOI on Zenodo: [10.5281/zenodo.24686619](https://doi.org/10.5281/zenodo.24686619)
+(release v2026.11.05).
+
 ## The tables
 
 | File | What it shows | As of | Page with the full method |
